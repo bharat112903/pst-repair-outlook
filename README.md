@@ -77,7 +77,7 @@ The tool recovers:
 
 ## Which Option Should You Choose?
 
-- **Choose the free online PST repair** if your file is up to 500 MB and you want a quick repair without installing any software.
+- **Choose the** [**free online PST repair**](https://repair.stellarinfo.com/outlook/) **if your file is up to 500 MB and you want a quick repair without installing any software.**
 - **Choose the desktop PST repair tool** if your file is larger than 500 MB, severely corrupted, or contains important business email data that requires advanced recovery.
 
 ---
